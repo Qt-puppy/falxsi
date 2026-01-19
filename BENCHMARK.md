@@ -63,7 +63,7 @@ For each played game:
 - Centipawn loss is accumulated per move
 
 All evaluations are performed post-game and do not influence gameplay.
-![Evaluation Pipeline](assets/diagrams/evaluation-pipeline.png)
+![Evaluation Pipeline](assets/diagrams/pipeline.png)
 
 ## 5. Metrics
 
