@@ -13,8 +13,7 @@ from move_selector import select_move
 
 
 ENGINE_PATH = "engine/stockfish/stockfish-android-armv8"
-TARGET_RATING = 1400
-
+TARGET_RATING = 2000
 
 def play_game(game_id: str):
     board = chess.Board()

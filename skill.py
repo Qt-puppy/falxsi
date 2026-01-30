@@ -25,7 +25,7 @@ def skill_params(rating: int):
     elif rating < 1800:
         return {
             "depth": 8,
-            "top_n": 3,
+            "top_n": 2,
             "blunder_chance": 0.07,
             "allow_random": True,
         }
